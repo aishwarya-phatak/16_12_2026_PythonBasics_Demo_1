@@ -1,5 +1,5 @@
-#3. sequences
-#str -- immutable
+# 3. sequences
+# str -- immutable
 name = "Aishwarya"
 
 organization = 'Bitcode'
@@ -10,7 +10,7 @@ Bitcode Technologies,
 Bhosale House,
 Erandawne,
 Karve Road,
-Pune 4. 
+Pune 4.
 """
 print(address)
 
@@ -31,3 +31,10 @@ print(name.upper())
 print(name.count("a"))          #number of occurrences of a
 print(name.find("s"))           #position/index of 's'
 print(name.title())
+
+
+# name1 = "Utkarsh"
+# print(name1[0:4])
+# print(name1[0:7:2])
+# print(name1[::2])
+# print(name1[-4:-1])
